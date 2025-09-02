@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>Lazaro Vinicius Seixas - Portfolio RU 5173479</title>
+</head>
+<body>
+
+    <!-- CABEÇALHO: aqui contém a navegação principal da página, um link com o texto "Portifólio Pessoal que leva direto de volta ao início da página; adicionei um icone de menu."-->
+
+    <header class="header">
+        <a href="#inicio" class="logo">Portifólio Pessoal</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre">Sobre mim</a>
+            <a href="#servico">Serviços</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- INÍCIO: aqui coloquei a imagem do lado esquerdo e a direita um texto inicial com efeito e icone do Github e Whatsapp -->
+
+    <section id="inicio" class="inicio">
+        <div class="inicio-img">
+            <img src="assets/Perfil.jpeg" alt="Profile Image">
+        </div>
+        <div class="inicio-content">
+            <h3>Olá, Eu sou um aspirante à</h3>
+            <h1>Desenvolvedor Web,</h1>
+            <h3>Meu nome é <span class="multiple-text"></span></h3>
+            <p>Sou apaixonado por tecnologia e busco sempre evoluir, criando projetos que unem design, funcionalidade e inovação.</p>
+            <p>Além de programar, gosto de me conectar com a natureza e principalmente de cantar e ouvir música. </p>
+            <div class="social-media">
+                <a href="https://github.com/suiciniva"><i class='bx bxl-github' ></i></a>
+                <a href="https://wa.me/5569984129852"><i class='bx  bx-phone'  ></i></a>
+        </div>
+        
+    </section>
+
+    <!-- SOBRE MIM: aqui inseri minhas formações e outra foto minha. -->
+
+    <section id="sobre" class="sobre">
+        <div class="sobre-content">
+            <h2 class="heading">Sobre <span>Mim</span> </h2>
+            <h3>Sou acadêmico de <span>Engenharia de Software</span></h3>
+            <p>Possuo formação em Engenharia Ambiental - UNINASSAU, atualmente estou no primeiro ano de Engenharia de Software na UNINTER em busca de novos conhecimentos e migração de área.</p>
+            <p>Fluência: Português (Nativo) e Inglês (Intermediário)</p>
+        </div>
+        <div class="sobre-img">
+            <img src="assets/Sobre.jpg" alt="">
+        </div>
+    </section>
+
+    <!-- SERVIÇOS: nesta guia apresento meus serviços (obs: não tenho projeto pra ser adicionado, porém coloquei meu github que mostra o que já desenvolvi na faculdade) -->
+
+    <section id="servico" class="servico">
+        <h2 class="heading">Meus <span>Serviços</span> </h2>
+
+        <div class="servico-container">
+            <div class="servico-box">
+                <i class='bx bx-code'></i>
+                <h3>Engenheiro Ambiental</h3>
+                <p>Ofereço soluções em Engenharia Ambiental, com foco em sustentabilidade, conformidade legal e eficiência. Realizo estudos e projetos ambientais, licenciamento, monitoramento e consultoria técnica. Meu objetivo é garantir o equilíbrio entre desenvolvimento e preservação, ajudando empresas e comunidades a adotarem práticas responsáveis.</p>
+                <a href="https://wa.me/5569984129852" class="btn">Saiba mais!</a>
+            </div>
+            <div class="servico-box">
+                <i class='bx bx-code'></i>
+                <h3>Desenvolvedor Web</h3>
+                <p>Crio sites e aplicações com foco em funcionalidade e designe. Utilizo as melhores práticas em HTML, CSS e JavaScript para construir experiências de usuário intuitivas e responsivas. Meu objetivo é transformar ideias em projetos digitais robustos e visualmente atraentes, que se destacam pela inovação e performance.</p>
+                <a href="https://github.com/suiciniva" class="btn">Saiba mais!</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO: aqui inseri um formulário para a pessoa digitar. -->
+
+    <section id="contato" class="contato">
+        <h2 class="heading">Fale <span>Comigo</span></h2>
+
+        <form action="#">
+            <div class="input-box">
+                <input type="text" name="nome" placeholder="Nome Completo" required>
+                <input type="email" name="email" placeholder="E-mail" required>
+            </div>
+            <div class="input-box">
+                <input type="number" name="numero" placeholder="Número de Telefone" required>
+                <input type="text" name="assunto" placeholder="Assunto" required>
+            </div>
+
+            <textarea name="message" id="" cols="30" rows="10" placeholder="Escreva sua mensagem" required></textarea>
+            <input type="submit" value="Enviar" class="btn">
+        </form>
+    </section>
+
+    <!-- RODAPÉ -->
+
+    <footer class="rodape">
+        <div class="social">
+                <a href="https://github.com/suiciniva"><i class='bx bxl-github' ></i></a>
+                <a href="https://wa.me/5569984129852"><i class='bx  bx-phone'  ></i></a>
+        </div>
+
+        <p class="copyright">
+            © Lázaro Vinícius Seixas - Todos os Direitos Reservados
+        </p>
+    </footer>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
